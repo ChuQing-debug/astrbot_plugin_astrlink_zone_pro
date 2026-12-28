@@ -1,0 +1,9 @@
+name: astrbot_plugin_astrlink_zone_pro
+display_name: AstrLinkZonePro
+desc: AstrLinkZonePro 动态流插件桥接，通过 AstrBot OpenAPI 插件扩展路由为 AstrLink 提供实例化动态流读写与互动工具
+short_desc: AstrLinkZonePro 动态流插件桥接
+version: "0.1.1"
+author: ChuQing
+repo: https://github.com/ChuQing-debug/astrbot_plugin_astrlink_zone_pro
+category: integration
+astrbot_version: ">=4.27.4"
